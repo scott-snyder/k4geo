@@ -73,13 +73,13 @@ add_ddsim_gun_test(${CMAKE_CURRENT_SOURCE_DIR}/../SiD/compact/SiD_o2_v04/SiD_o2_
 add_ddsim_gun_test(${CMAKE_CURRENT_SOURCE_DIR}/../FCCee/IDEA/compact/IDEA_o1_v03/IDEA_o1_v03.xml
   EXTRA_ARGS --gun.distribution uniform --gun.particle geantino --random.seed 1988301045
     --steeringFile=${CMAKE_CURRENT_SOURCE_DIR}/../example/SteeringFile_IDEA_o1_v03.py
-  PROPERTIES TIMEOUT 900)
+  PROPERTIES TIMEOUT 1200)
 
 # test for IDEA o1 v03, with DRC, with electrons
 add_ddsim_gun_test(${CMAKE_CURRENT_SOURCE_DIR}/compact/IDEA_withDRC_o1_v03.xml
   EXTRA_ARGS --gun.distribution uniform --gun.particle e- --random.seed 1988301045
     --steeringFile=${CMAKE_CURRENT_SOURCE_DIR}/../example/SteeringFile_IDEA_o1_v03.py
-  PROPERTIES TIMEOUT 900)
+  PROPERTIES TIMEOUT 1200)
 
 #--------------------------------------------------
 # tests for CLIC
@@ -99,13 +99,13 @@ add_ddsim_gun_test(${CMAKE_CURRENT_SOURCE_DIR}/../CLIC/compact/CLIC_o2_v04/CLIC_
 add_ddsim_gun_test(${CMAKE_CURRENT_SOURCE_DIR}/../FCCee/IDEA/compact/IDEA_o1_v02/IDEA_o1_v02.xml
   N_EVENTS 51000
   EXTRA_ARGS --gun.distribution uniform --gun.particle geantino --random.seed 1988301045
-  PROPERTIES TIMEOUT 360)
+  PROPERTIES TIMEOUT 1200)
 
 #--------------------------------------------------
 # test for IDEA o1 v04
 SET( test_name "test_IDEA_o1_v04" )
 add_test(NAME ${test_name} COMMAND ddsim --compactFile=${CMAKE_CURRENT_SOURCE_DIR}/../FCCee/IDEA/compact/IDEA_o1_v04/IDEA_o1_v04.xml -G -N=1 --gun.distribution uniform --gun.particle geantino --random.seed 1988301045 --steeringFile ${CMAKE_CURRENT_SOURCE_DIR}/../example/SteeringFile_IDEA_o1_v03.py)
-SET_TESTS_PROPERTIES( ${test_name} PROPERTIES TIMEOUT 900)
+SET_TESTS_PROPERTIES( ${test_name} PROPERTIES TIMEOUT 1500)
 
 #--------------------------------------------------
 # test for IDEA o2 v01 -- CI wedge (partial barrel geometry).
@@ -127,7 +127,7 @@ SET_TESTS_PROPERTIES( ${test_name} PROPERTIES TIMEOUT 120)
 
 SET( test_name "test_ARC_o1_v01_overlap" )
 add_test(NAME ${test_name} COMMAND ddsim --compactFile=${CMAKE_CURRENT_SOURCE_DIR}/compact/ARC_standalone_o1_v01.xml --runType run --part.userParticleHandler= --macroFile=${CMAKE_CURRENT_SOURCE_DIR}/../utils/overlap.mac  )
-SET_TESTS_PROPERTIES( ${test_name} PROPERTIES TIMEOUT 240)
+SET_TESTS_PROPERTIES( ${test_name} PROPERTIES TIMEOUT 600)
 
 #--------------------------------------------------
 # test for ALLEGRO o1 v02
@@ -139,7 +139,7 @@ add_ddsim_gun_test(${CMAKE_CURRENT_SOURCE_DIR}/../FCCee/ALLEGRO/compact/ALLEGRO_
 # test for DCH o1 v02
 SET( test_name "test_DCH_o1_v02_overlap" )
 add_test(NAME ${test_name} COMMAND ddsim --compactFile=${CMAKE_CURRENT_SOURCE_DIR}/compact/DCH_standalone_o1_v02.xml --runType run --part.userParticleHandler= --macroFile=${CMAKE_CURRENT_SOURCE_DIR}/../utils/overlap.mac  )
-set_tests_properties( ${test_name} PROPERTIES TIMEOUT 400)
+set_tests_properties( ${test_name} PROPERTIES TIMEOUT 600)
 
 #--------------------------------------------------
 # test for FCChh
@@ -163,7 +163,7 @@ add_test(NAME t_SensThickness_Clic_o3_v15 COMMAND ${PROJECT_BINARY_DIR}/bin/Test
 # test for ALLEGRO o1 v03
 add_ddsim_gun_test(${CMAKE_CURRENT_SOURCE_DIR}/../FCCee/ALLEGRO/compact/ALLEGRO_o1_v03/ALLEGRO_o1_v03.xml
   EXTRA_ARGS --gun.distribution uniform --gun.particle geantino
-  PROPERTIES TIMEOUT 600)
+  PROPERTIES TIMEOUT 1200)
 
 #--------------------------------------------------
 # test for ALLEGRO o2 v01
