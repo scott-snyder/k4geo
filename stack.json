@@ -1,11 +1,12 @@
 {
   "version": 5,
-  "prev": "045e3a6b276a5367b94fdd7b3a42b3f7a83271fe",
-  "head": "b8eda4ce0c02455fc63119afb86efb1ee57347da",
+  "prev": "715e12e677eca951fbde5d260a0315f6d18a1418",
+  "head": "cc4862214c622306bb1a3129664601774b0b3fd6",
   "applied": [
     "nosystem",
     "rowxml",
-    "timeout"
+    "timeout",
+    "refresh-temp"
   ],
   "unapplied": [
     "ecal-subdet-volman",
@@ -26,6 +27,9 @@
     },
     "timeout": {
       "oid": "b8eda4ce0c02455fc63119afb86efb1ee57347da"
+    },
+    "refresh-temp": {
+      "oid": "cc4862214c622306bb1a3129664601774b0b3fd6"
     },
     "ecal-subdet-volman": {
       "oid": "bbb27cb32b040401c9a3f1b7c621563125eb02e5"
