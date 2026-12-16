@@ -1,9 +1,10 @@
 {
   "version": 5,
-  "prev": "675915cef1a07936a6a8ba049691f8488ad24bdb",
-  "head": "142960cc0362f2fbbcd9110fb024624a1390b84b",
+  "prev": "2865653d90adfa00f70a314ef9eb68e0683a6b64",
+  "head": "b4f1d7260f06f03cf67962bd28193cb24a9d0f8e",
   "applied": [
-    "timeout"
+    "timeout",
+    "refresh-temp"
   ],
   "unapplied": [],
   "hidden": [
@@ -12,6 +13,9 @@
   "patches": {
     "timeout": {
       "oid": "142960cc0362f2fbbcd9110fb024624a1390b84b"
+    },
+    "refresh-temp": {
+      "oid": "b4f1d7260f06f03cf67962bd28193cb24a9d0f8e"
     },
     "ecal-subdet-volman": {
       "oid": "a8b8f7f10ec87e189cfd2385c28edff109390f98"
